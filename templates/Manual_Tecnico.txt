@@ -1,0 +1,12 @@
+Projeto: [nome] | Versão: [versão] | Atualização: [data]
+Arquitetura e requisitos:
+Componentes, versões e dependências:
+Instalação e configuração:
+Arquivos, caminhos e referências:
+Operação:
+Diagnóstico e manutenção:
+Backup e restauração:
+Migração/reconstrução:
+Testes executados e evidências:
+Limites, lacunas e pendências:
+Histórico:

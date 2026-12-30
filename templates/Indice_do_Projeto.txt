@@ -1,0 +1,11 @@
+Projeto: [nome]
+Atualização: [data] | Estado: [rascunho / aprovado / implementado / testado / outro]
+Objetivo:
+Decisões aprovadas e evidências:
+Arquivos oficiais (nome, versão, caminho/ref.):
+Referências (caminho/ref., estado):
+Dependências e restrições:
+Pendências e lacunas:
+Histórico e alterações:
+Próximos passos:
+Procedimento de retomada (fontes a consultar):

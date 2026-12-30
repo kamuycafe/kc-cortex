@@ -1,0 +1,14 @@
+[Nome escolhido] — MAPA DO SISTEMA
+Versão: [versão] | Atualizado em: [data]
+Raiz: [caminho/link/ID verificado]
+Responsável: [identificação opcional]
+Setor de preservação: [nome | caminho | ID verificado se disponível]
+Setor de referências: [nome | caminho | ID verificado se disponível]
+Mapa de pastas (hierarquia | setor de preservação | setor de referências | referências/IDs reais):
+[preencher por pasta, inclusive subpastas]
+Áreas independentes: [escopo, caminho ou nenhuma]
+Fora do escopo: [exclusões]
+Localização do manual: [referência]
+Estado de validação: [leitura / escrita / nova conversa / backup]
+Pendências: [lacunas ou nenhuma confirmada]
+Atualizar imediatamente após mudanças estruturais; conferir a gravação. Não inventar IDs.
